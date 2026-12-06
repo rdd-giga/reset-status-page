@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 1832,
-    "timeDay": 1493,
-    "timeWeek": 1719,
-    "timeMonth": 1680,
+    "timeDay": 1701,
+    "timeWeek": 1762,
+    "timeMonth": 1693,
     "timeYear": 1818,
     "dailyMinutesDown": {}
   },
@@ -29,10 +29,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 988,
-    "timeDay": 857,
-    "timeWeek": 986,
-    "timeMonth": 986,
-    "timeYear": 989,
+    "timeDay": 969,
+    "timeWeek": 1010,
+    "timeMonth": 992,
+    "timeYear": 990,
     "dailyMinutesDown": {}
   },
   {
@@ -47,10 +47,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 997,
-    "timeDay": 842,
-    "timeWeek": 982,
-    "timeMonth": 955,
-    "timeYear": 990,
+    "timeDay": 996,
+    "timeWeek": 1010,
+    "timeMonth": 961,
+    "timeYear": 991,
     "dailyMinutesDown": {}
   },
   {
@@ -59,7 +59,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/reset.build.ico",
     "slug": "reset-socket-api",
     "status": "down",
-    "uptime": "10.44%",
+    "uptime": "10.43%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -70,7 +70,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-05": 18,
+      "2026-12-06": 20,
+      "2026-12-05": 1440,
       "2026-12-04": 1440,
       "2026-12-03": 1440,
       "2026-12-02": 1440,
@@ -433,8 +434,7 @@
       "2025-12-10": 1440,
       "2025-12-09": 1440,
       "2025-12-08": 1440,
-      "2025-12-07": 1440,
-      "2025-12-06": 1440
+      "2025-12-07": 1440
     }
   }
 ]
